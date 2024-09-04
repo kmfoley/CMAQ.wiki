@@ -13,6 +13,9 @@ First part only changes NH3 and NH3_Emis output in CCTM_DRYDEP flies.
 Second part changes NH3 deposition when running without ammonia bi-directional exchange (ABFLUX). This change causes a minor increase in PM and decreases O3 (see figure below). 
 Gives more accurate NH3 dry dep flux estimate.
 
+![334592675-28d184de-030b-4984-9b3b-3b81bf6028a4](https://github.com/user-attachments/assets/d33aaef1-3338-40a1-8f5e-98fee5c73a7d)
+
+
 
 <table>
 <thead>
